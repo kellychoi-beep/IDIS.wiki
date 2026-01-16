@@ -1,4 +1,4 @@
-로그
+📄로그 :
 ```
 StreamingQueue::NEED_KEY_FRAME (5) : 2
 ```
