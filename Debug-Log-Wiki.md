@@ -33,12 +33,15 @@
 Markdown 기본 문법은 아래 링크를 참고해주세요.  
 👉 <https://www.yunseo.kim/ko/posts/github-markdown-syntax-summary/>
 
+**작성예시**
+
+
 <br>
 <br>
 
 ## 🔍 Wiki 검색 방법
 ### 1️⃣ GitHub 상단 검색 (권장 ⭐)
-- GitHub 상단의 검색창에 **찾고자 하는 키워드를 먼저 입력**한 뒤,  
+- GitHub 상단의 검색창에 <span style="color:red">찾고자 하는 키워드를 먼저 입력</span>한 뒤,  
 `repo:계정명/레포이름` 또는 `path:/wiki` 조건을 활용하여  
 해당 Wiki 페이지를 검색합니다.  
 <img width="200" height="39" alt="image" src="https://github.com/user-attachments/assets/95663bcc-6fa6-477f-b773-d150adb6edac" />
