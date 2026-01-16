@@ -1,7 +1,7 @@
 <h1> Camera </h1>
     <details>
     <summary>
-        🤖 Log
+        🤖 중요 Log
     </summary>
     <ul>
         <li><a href="#"> 🦗 테스트1</a> </li>
@@ -12,7 +12,7 @@
 <h1> NVR </h1>
     <details>
     <summary>
-        🤖 Log
+        🤖 중요 Log
     </summary>
     <ul>
         <li><a href="#"> 🦗 테스트1</a> </li>
