@@ -25,7 +25,7 @@
 | IDIS Solution Suite    |[INEX]|
 
 
-#🧾 Wiki 작성 형식 (Markdown)
+# 🧾 Wiki 작성 형식 (Markdown)
 
 본 위키는 Markdown 형식으로 작성합니다.
 
@@ -33,11 +33,15 @@ Markdown 기본 문법은 아래 링크를 참고해주세요.
 👉 <https://www.yunseo.kim/ko/posts/github-markdown-syntax-summary/>
 
 
-#🔍 Wiki 검색 방법
+# 🔍 Wiki 검색 방법
 ### 1️⃣ GitHub 상단 검색 (권장 ⭐)
+<img width="200" height="39" alt="image" src="https://github.com/user-attachments/assets/95663bcc-6fa6-477f-b773-d150adb6edac" />
+<img width="1474" height="296" alt="image" src="https://github.com/user-attachments/assets/c28c1f96-f0d7-448b-8142-febf80d2ed47" />
+맨 앞에 검색 단어 입력
 
 ### 2️⃣ Wiki 페이지 내 검색
 - Wiki 우측 상단 Search 사용  
+<img width="314" height="131" alt="image" src="https://github.com/user-attachments/assets/8a9c7337-afd2-4e9a-9a61-2892367e101e" />
 
 ---
 
