@@ -14,16 +14,16 @@
 
 
 # ✍️ Wiki 작성 규칙  
-## 1️⃣ 제목 작성 규칙 (필수)
+### 1️⃣ 제목 작성 규칙 (필수)
 로그의 발생 주체에 따라 제목 앞에 구분 태그를 반드시 붙여주세요.
-> 카메라 로그 → [CAM]
+> ex) 카메라 로그 → [CAM]
 
-## 2️⃣ 용어 표준화 규칙 (혼용 방지)
 본 위키에서는 아래 표기를 공식 표기로 통일합니다.
-| Left-aligned | Right-aligned  |
-| :---         |     :---:      | 
-| git status   | git status     | 
-| git diff     | git diff       |
-| git diff     | git diff       |
+| 대상 | 표기 |
+| :---       |     :---:      | 
+| Camera   | [CAM]    | 
+| Recorder     | [NVR]  |
+| IDIS Center     | [IRAS]  |
+| IDIS Solution Suite    |[INEX]|
 
 
