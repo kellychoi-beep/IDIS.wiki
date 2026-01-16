@@ -29,8 +29,7 @@
 
 ## 🧾 Wiki 작성 형식 (Markdown)
 
-본 위키는 Markdown 형식으로 작성합니다.
-
+본 위키는 Markdown 형식으로 작성합니다.  
 Markdown 기본 문법은 아래 링크를 참고해주세요.  
 👉 <https://www.yunseo.kim/ko/posts/github-markdown-syntax-summary/>
 
@@ -39,14 +38,18 @@ Markdown 기본 문법은 아래 링크를 참고해주세요.
 
 ## 🔍 Wiki 검색 방법
 ### 1️⃣ GitHub 상단 검색 (권장 ⭐)
+- GitHub 상단의 검색창에 **찾고자 하는 키워드를 먼저 입력**한 뒤,  
+`repo:계정명/레포이름` 또는 `path:/wiki` 조건을 활용하여  
+해당 Wiki 페이지를 검색합니다.  
 <img width="200" height="39" alt="image" src="https://github.com/user-attachments/assets/95663bcc-6fa6-477f-b773-d150adb6edac" />
 <img width="1474" height="296" alt="image" src="https://github.com/user-attachments/assets/c28c1f96-f0d7-448b-8142-febf80d2ed47" />
-맨 앞에 검색 단어 입력
+
 <br>
 
 ### 2️⃣ Wiki 페이지 내 검색
-- Wiki 우측 상단 Search 사용  
+- Wiki 우측 상단 Search 사용 (다만, 해당 검색 기능은 페이지 제목 기준으로만 검색되며, 본문 내용은 검색 대상에 포함되지 않습니다.)  
 <img width="314" height="131" alt="image" src="https://github.com/user-attachments/assets/8a9c7337-afd2-4e9a-9a61-2892367e101e" />
+
 
 <br>
 <br>
