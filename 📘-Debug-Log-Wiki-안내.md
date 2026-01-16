@@ -11,7 +11,7 @@
 
 
 
-# ✍️ Wiki 작성 규칙  
+## ✍️ Wiki 작성 규칙  
 ### 1️⃣ 제목 작성 규칙 (필수)
 로그의 발생 주체에 따라 제목 앞에 구분 태그를 반드시 붙여주세요.
 > ex) 카메라 로그 → [CAM]
@@ -25,7 +25,7 @@
 | IDIS Solution Suite    |[INEX]|
 
 
-# 🧾 Wiki 작성 형식 (Markdown)
+## 🧾 Wiki 작성 형식 (Markdown)
 
 본 위키는 Markdown 형식으로 작성합니다.
 
@@ -33,7 +33,7 @@ Markdown 기본 문법은 아래 링크를 참고해주세요.
 👉 <https://www.yunseo.kim/ko/posts/github-markdown-syntax-summary/>
 
 
-# 🔍 Wiki 검색 방법
+## 🔍 Wiki 검색 방법
 ### 1️⃣ GitHub 상단 검색 (권장 ⭐)
 <img width="200" height="39" alt="image" src="https://github.com/user-attachments/assets/95663bcc-6fa6-477f-b773-d150adb6edac" />
 <img width="1474" height="296" alt="image" src="https://github.com/user-attachments/assets/c28c1f96-f0d7-448b-8142-febf80d2ed47" />
