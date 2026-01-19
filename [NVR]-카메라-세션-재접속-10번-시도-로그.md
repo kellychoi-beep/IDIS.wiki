@@ -7,6 +7,7 @@
 <br>
 
 의미:10회 재연결 시도했지만 실패함
+
 <br>
 
 출처: <https://partners.idisglobal.com/technicalSupport/ticket_view?idx=154631>
